@@ -14,7 +14,7 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@getalby/sdk": "^5.1.1",
-    "@hookform/resolvers": "^6.0.2",
+    "@hookform/resolvers": "^7.0.9",
     "@noble/hashes": "^1.3.1",
     "@nostrify/nostrify": "^0.55.1",
     "@nostrify/react": "^0.5.2",
